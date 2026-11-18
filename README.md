@@ -1,2 +1,2 @@
 my new project
-on idea frog
+on idea 
