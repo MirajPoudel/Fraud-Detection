@@ -1,2 +1,2 @@
-fj a foi fjf u8fmy new project
+fj a foi fjf my new project
 on idea 
