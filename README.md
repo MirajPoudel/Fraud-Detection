@@ -1,2 +1,2 @@
-my new project
+my new ct
 on idea
