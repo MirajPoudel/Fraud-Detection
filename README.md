@@ -1,2 +1,2 @@
-fj a foi fjf my new project
+fj a foi my new project
 on idea 
