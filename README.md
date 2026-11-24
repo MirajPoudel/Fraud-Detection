@@ -1,2 +1,2 @@
-fj a my new project
+my new project
 on idea 
