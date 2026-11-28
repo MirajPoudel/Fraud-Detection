@@ -1,4 +1,4 @@
 my new ct
 
-not well today
+not well toda
 so i will push tommorow
