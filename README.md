@@ -17,4 +17,4 @@ Explain in Nepali
 
 and show the explanation.
 
-Important: don't translate the entire technical lesson blindly. Use Nepali mainly for difficult concepts, explanations and examples while keeping technical terminology in English where appropriate.
+Imp
