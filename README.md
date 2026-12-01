@@ -15,6 +15,4 @@ Normalization (डेटाबेसमा दोहोरिएको data क�
 Teacher could click:
 Explain in Nepali
 
-and show the explanation.
-
 Imp
