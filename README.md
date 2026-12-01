@@ -11,5 +11,3 @@ English + Nepali explanation
 For difficult terminology:
 Normalization
 Normalization (डेटाबेसमा दोहोरिएको data कम गर्ने प्रक्रिया)
-
-Teacher could click
