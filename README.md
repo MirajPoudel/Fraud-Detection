@@ -4,8 +4,7 @@ not well toda
 to
 This is very relevant for Nepal.
 
-Teacher can generate:
-
+Teacher can gene
 English + Nli explanation
 
 For difficult terminology:
