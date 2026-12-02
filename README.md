@@ -5,8 +5,7 @@ to
 This is very relevant for Nepal.
 
 Teacher can gene
-English + Nli explanation
-
+English + Nli explanati
 For difficult terminology:
 Normalization
 Normalization (डेटाबेसमा दोहोरिएको data कम गर्ने प्रक्रिया)
