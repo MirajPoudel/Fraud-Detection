@@ -6,7 +6,7 @@ This is very relevant for Nepal.
 
 Teacher can generate:
 
-English + Nepali explanation
+English + Nli explanation
 
 For difficult terminology:
 Normalization
