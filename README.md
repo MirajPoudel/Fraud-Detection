@@ -8,4 +8,4 @@ Teacher can gene
 English + Nli explanati
 For difficult terminology:
 Normalization
-Normalization
+Norma
