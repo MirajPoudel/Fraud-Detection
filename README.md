@@ -7,5 +7,3 @@ This is very relevant for Nepal.
 Teacher can gene
 English + Nli explanati
 For difficult terminology:
-Normalization
-Norma
