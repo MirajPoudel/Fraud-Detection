@@ -4,4 +4,4 @@ not well toda
 to
 This is very relevant for Nepal.
 
-Teacher can 
+Tea
