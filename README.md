@@ -4,4 +4,3 @@ not well toda
 to
 This is very relevant for Nepal.
 
-Tea
