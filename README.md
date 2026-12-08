@@ -2,5 +2,4 @@ my new ct
 hi i watched
 not well toda
 to
-This is very relevant for Nepal.
 
