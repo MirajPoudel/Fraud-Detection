@@ -1,4 +1,4 @@
 my new ct
 hi i watched
 not well toda
-hi i am miraj 
+hi i am mira
